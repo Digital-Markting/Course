@@ -52,7 +52,8 @@
     box-shadow: 0 2px 20px rgba(0,0,0,0.1);
     z-index: 1000;
     display: flex;
-    justify-content: space-between;
+    justify-content: center; /* تم تغييرها لتوسيط العناصر */
+    gap: 40px;               /* إضافة مسافة مناسبة بين الشعار والروابط */
     align-items: center;
     transition: all 0.3s;
   }
@@ -77,6 +78,7 @@
     gap: 25px;
     list-style: none;
     align-items: center;
+    margin: 0 auto; /* هذا السطر سيقوم بتوسيط الروابط تلقائياً داخل الهيدر */
   }
   
   .nav-links a {
@@ -1273,7 +1275,7 @@
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <section class="hero">
   <div class="hero-content">
-    <div class="badge">🎓 برنامج تدريبي متكامل</div>
+    <div class="badge">🎓 برنامج تدريبي متكامل ومعتمد</div>
     <h1>الحقيبة التدريبية الشاملة<br>للتسويق الرقمي والسوشيال ميديا</h1>
     <p class="hero-subtitle">من الصفر إلى الاحتراف في 18 محاضرة عملية</p>
     <p class="hero-description">
@@ -1356,7 +1358,7 @@
     </div>
     <div class="trust-item">
       <span class="icon">🎓</span>
-      <span>شهادة معتمدة</span>
+      <span>شهادة اتمام الدورة</span>
     </div>
     <div class="trust-item">
       <span class="icon">🔄</span>
@@ -1796,7 +1798,7 @@
     </div>
     
     <p style="margin-top: 40px; font-size: 1.1em; opacity: 0.9;">
-
+     
     </p>
   </div>
 </section>
